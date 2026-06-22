@@ -1,0 +1,6 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain-core
+langchain-ollama
+pytest
+pytest-asyncio
